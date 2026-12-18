@@ -52,7 +52,7 @@ This repository organizes hardware profiles into dedicated brand folders and sub
 | :--- | :--- | :--- |
 | **`samsung series`** | `galaxy z series`<br>`galaxy tab series`<br>`galaxy s series`<br>`galaxy a series` | **Samsung Galaxy Lineup**:<br>• **Z Series (Foldables/Flips)**: Z Fold8 Ultra/8/7/6/5/4/3/2 (Main & Cover screens), Z Flip8/7/7 FE/6/5/4/3, Z TriFold, Galaxy Fold.<br>• **Tabs**: Tab S11 Ultra, Tab S10+, Tab S9/FE, Tab A9/A9+, Tab Active5, Tab S8/S7, etc.<br>• **S Series**: Flagship phones (S24 Ultra, S23, S22, FE series).<br>• **A Series**: Popular mid-range smartphones (A55, A54, A35, A15, A05, etc.). |
 | **`google pixel series`** | `pixel flagship series`<br>`pixel a series`<br>`pixel fold series` | **Google Pixel**: Pixel 9 Pro XL, Pixel 9, Pixel 8a, Pixel 7, Pixel Fold (Main & Cover screen), Pixel 6. |
-| **`xiaomi series`** | `xiaomi flagship series`<br>`redmi series`<br>`poco series` | **Xiaomi / Redmi / POCO**: Xiaomi 15/14/13/12/11 series, Redmi Note 14/13/12/11, POCO F6 Pro/F6/F5/X6/M6/C65. |
+| **`xiaomi series`** | `xiaomi flagship series`<br>`redmi series`<br>`poco series` | **Xiaomi / Redmi / POCO**: Xiaomi 15/14/13/12/11 series, Redmi Note 14/13/12/11, POCO F8 Ultra/F6 Pro/F6/F5/X6/M6/C65. |
 | **`vivo and iqoo series`**| `vivo x series`<br>`vivo v series`<br>`vivo y and t series`<br>`iqoo series` | **Vivo & iQOO**: Vivo X100, V30/V29/V27, Y200/Y100, T2x, and iQOO 12/Neo 8/Neo 7/Z9/Z7 gaming series. |
 | **`oneplus series`** | `oneplus flagship series`<br>`oneplus nord series` | **OnePlus**: OnePlus 13/12/11/10/9/8 series and Nord 4/3/2/CE series. |
 | **`motorola series`** | `edge series`<br>`moto g series` | **Motorola**: Moto Edge 50/40/30 series and Moto G84/G64/G54 series. |
